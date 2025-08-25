@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+	  <PackageId>ExportPPTX</PackageId>
+	  <Version>1.1.4</Version>
+	  <Authors>Kishore</Authors>
+	  <Authors>Kishore</Authors>
+	  <Description>Reusable Functionality for exporting data as ppt which includes images. Developed by Kishore S - SyncFusion</Description>
+	  <PackageOutputPath>.\nupkg</PackageOutputPath>
+	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Syncfusion.Presentation.Net.Core" Version="30.2.5" />
+  </ItemGroup>
+
+</Project>
